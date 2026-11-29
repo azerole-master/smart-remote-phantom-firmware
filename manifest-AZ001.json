@@ -1,8 +1,8 @@
 {
-  "version": "1.6.2",
-  "url": "https://raw.githubusercontent.com/jmvandamme/smart-remote-phantom-firmware/main/firmware/smart-remote-phantom-AZ001-1.6.2.bin",
+  "version": "1.6.3",
+  "url": "https://raw.githubusercontent.com/azerole-master/smart-remote-phantom-firmware/main/firmware/smart-remote-phantom-AZ001-1.6.3.bin",
   "size": 1436608,
-  "sha256": "4fef3ae0f0c7663f1033fcaac7efefe32206a83fe156dc4c3663378586ee816d",
-  "notes": "Boutons de préréglage du volume toujours sur une ligne, même sur les petits écrans.",
-  "signature": "MEYCIQC7vFxhg/QFyjUzSVcx5qKGD9GJcwu/0as+ui3M91KgcAIhANdEW7vo4yxp8aYtbaXP9Dr1LWvrGZlLtV47YUCObFj9"
+  "sha256": "f849773511f51ab2a3888826cda4ceea3530211edbd1d998af191567e10838bf",
+  "notes": "Nouvelle adresse de téléchargement des mises à jour.",
+  "signature": "MEUCIQCUUvvitPOaBfVPVm5VOkfsziHbesMbGv2TY3EBMA/yrgIgbv+6uRthC+0FODuu1WVHyw57CqHZRnS4uudkScfcpXY="
 }
