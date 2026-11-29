@@ -1,0 +1,8 @@
+{
+  "version": "1.4.0",
+  "url": "https://raw.githubusercontent.com/jmvandamme/smart-remote-phantom-firmware/main/firmware/smart-remote-phantom-1.4.0-hw2.bin",
+  "size": 1441072,
+  "sha256": "2c5ef023ee28c23e8825a1e966fc0cd82a610a967b623fd2409f1542e67c2e25",
+  "notes": "Nouveau nom : Smart Remote Phantom. Mises à jour depuis le nouveau dépôt.",
+  "signature": "MEUCIBLGzBCewYE2MuDTaloC4JlFMCRgYIZOrXJsbRRJk+g6AiEA1A7EWq4u0hlGGSFH4CqNJeMQ8iPwzmoSUGhUbt/7www="
+}
