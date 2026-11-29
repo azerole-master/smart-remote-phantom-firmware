@@ -1,8 +1,8 @@
 {
-  "version": "1.4.1",
-  "url": "https://raw.githubusercontent.com/jmvandamme/smart-remote-phantom-firmware/main/firmware/smart-remote-phantom-1.4.1-hw1.bin",
-  "size": 1433248,
-  "sha256": "6034f3b40f1262d7f06bebb63d30ec3b7c7fd2543bb2f5799e9dadfe31c8de18",
-  "notes": "Les téléphones récupèrent la nouvelle icône au lieu de garder l'ancienne en cache.",
-  "signature": "MEYCIQDBUuNwDmMXxNA6kpLaf9wenl9ckJ8dCOL7AdNJwFcjzQIhAPk6JP24ebTkKlYGaCzhuCYK0mSC04hraCmaIzpXABKN"
+  "version": "1.5.0",
+  "url": "https://raw.githubusercontent.com/jmvandamme/smart-remote-phantom-firmware/main/firmware/smart-remote-phantom-1.5.0-hw1.bin",
+  "size": 1435952,
+  "sha256": "e09e3f00229730395c447d7d6b26b1bdeeb2f0a3f59e9f05f496b6aaef9312ef",
+  "notes": "Point rouge sur ⚙ quand une mise à jour est disponible (vérification toutes les 12 h). Aide à l'installation de l'application sur iPhone et Android.",
+  "signature": "MEQCICIT6YgPqMsxmDx5kK57ik5ousHRWLnGopA5ZAVOYFDGAiAmU92AnNCUudhnKCgomMmpJs9qNZqDunvI6lXxach/Xw=="
 }
