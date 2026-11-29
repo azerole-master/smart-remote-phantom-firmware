@@ -1,8 +1,8 @@
 {
-  "version": "1.2.0",
-  "url": "https://raw.githubusercontent.com/jmvandamme/remote-phantom-firmware/main/firmware/remote-phantom-1.2.0-esp32c6.bin",
-  "size": 1379152,
-  "sha256": "8970e14efd884b493d7df29db266e74d38f4ec04f142086a0a43cd6ff035c143",
-  "notes": "Voyant d'état sur la LED bleue : éteinte quand tout va bien, clignotante en configuration, en connexion ou pendant une mise à jour.",
-  "signature": "MEQCIFWVyUOMIkNr1e/oCZcRaXtzyX5zEfD3a6hFTKqrI+mHAiBO+VsHY/TSJ2mA5md3FDrnPDo0VVHxhvfWPsy9itsqIw=="
+  "version": "1.3.0",
+  "url": "https://raw.githubusercontent.com/jmvandamme/remote-phantom-firmware/main/firmware/remote-phantom-1.3.0-esp32c6.bin",
+  "size": 1413232,
+  "sha256": "e870a205ea59988ddf8b376a178ee2a132b8fcfcc629246d6cfbaf950c5d5f41",
+  "notes": "Installation comme application (PWA) sur l'écran d'accueil iPhone et Android : manifeste et icônes.",
+  "signature": "MEQCICZFQ4LvNjwcI9ye3RZfCjFMPWVugWsRbOFbIp/b5tL+AiATt5eayB9Xr45UjptCWu42M0VpLyl5ZXfGWtl/ZIJ6Ww=="
 }
