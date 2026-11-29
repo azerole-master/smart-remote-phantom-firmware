@@ -1,8 +1,8 @@
 {
-  "version": "1.4.0",
-  "url": "https://raw.githubusercontent.com/jmvandamme/smart-remote-phantom-firmware/main/firmware/smart-remote-phantom-1.4.0-hw2.bin",
-  "size": 1441072,
-  "sha256": "2c5ef023ee28c23e8825a1e966fc0cd82a610a967b623fd2409f1542e67c2e25",
-  "notes": "Nouveau nom : Smart Remote Phantom. Mises à jour depuis le nouveau dépôt.",
-  "signature": "MEUCIBLGzBCewYE2MuDTaloC4JlFMCRgYIZOrXJsbRRJk+g6AiEA1A7EWq4u0hlGGSFH4CqNJeMQ8iPwzmoSUGhUbt/7www="
+  "version": "1.4.1",
+  "url": "https://raw.githubusercontent.com/jmvandamme/smart-remote-phantom-firmware/main/firmware/smart-remote-phantom-1.4.1-hw2.bin",
+  "size": 1441088,
+  "sha256": "6ea9fb2810e50b1ac1e98510086caea6d543188bab7ab6b92d14300ed5654c7f",
+  "notes": "Les téléphones récupèrent la nouvelle icône au lieu de garder l'ancienne en cache.",
+  "signature": "MEYCIQDUUeL/gDEcrujpONm5dOrVKMOv7djC43gXXE9hO+UhpQIhAL7IOXQar0nP/vdxG9YSlwUBQQMSha+B76plXZ4MQVwr"
 }
