@@ -1,8 +1,8 @@
 {
-  "version": "1.5.0",
-  "url": "https://raw.githubusercontent.com/jmvandamme/smart-remote-phantom-firmware/main/firmware/smart-remote-phantom-1.5.0-hw1.bin",
-  "size": 1435952,
-  "sha256": "e09e3f00229730395c447d7d6b26b1bdeeb2f0a3f59e9f05f496b6aaef9312ef",
-  "notes": "Point rouge sur ⚙ quand une mise à jour est disponible (vérification toutes les 12 h). Aide à l'installation de l'application sur iPhone et Android.",
-  "signature": "MEQCICIT6YgPqMsxmDx5kK57ik5ousHRWLnGopA5ZAVOYFDGAiAmU92AnNCUudhnKCgomMmpJs9qNZqDunvI6lXxach/Xw=="
+  "version": "1.5.1",
+  "url": "https://raw.githubusercontent.com/jmvandamme/smart-remote-phantom-firmware/main/firmware/smart-remote-phantom-1.5.1-hw1.bin",
+  "size": 1436096,
+  "sha256": "106b0c7ffa0f1cb04aaebf97f5a57fed1ae278383d9c483d174b275fae8e5c47",
+  "notes": "Point d'accès de configuration ouvert, sans mot de passe (mot de passe facultatif dans les réglages). Point rouge sur ⚙ pour les mises à jour, aide à l'installation de l'application.",
+  "signature": "MEYCIQDGl7GD06ZqUpQoUnBl9sjiYFJ53TNWcDWdKrqO2jFDDwIhAOot3nZPFWPhJOKnkm42Hpy0VZGLRQj1YEZZNZH1NyOT"
 }
