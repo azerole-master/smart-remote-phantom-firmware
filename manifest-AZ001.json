@@ -1,0 +1,8 @@
+{
+  "version": "1.6.0",
+  "url": "https://raw.githubusercontent.com/jmvandamme/smart-remote-phantom-firmware/main/firmware/smart-remote-phantom-AZ001-1.6.0.bin",
+  "size": 1436096,
+  "sha256": "399540dd8306d9eb2b25ea14f5cd9f1991f341118cf562f202aa3edd7e489488",
+  "notes": "Nom de modèle AZ001 dans les fichiers de mise à jour.",
+  "signature": "MEYCIQCw100DLrLeW2WZYs+C3kVUeHW9FrIf+xYlLAbibMjniAIhAMUIAun+yXexT5nKFETHwEmG6s9dPhmbIlIGTGy/VpKy"
+}
