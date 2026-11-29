@@ -1,8 +1,0 @@
-{
-  "version": "1.5.1",
-  "url": "https://raw.githubusercontent.com/jmvandamme/smart-remote-phantom-firmware/main/firmware/smart-remote-phantom-1.5.1-hw2.bin",
-  "size": 1443936,
-  "sha256": "ba754bced905a393644876d0a4be811cfdc20d1065f82eaa6c922be6be3b192d",
-  "notes": "Point d'accès de configuration ouvert, sans mot de passe (mot de passe facultatif dans les réglages). Point rouge sur ⚙ pour les mises à jour, aide à l'installation de l'application.",
-  "signature": "MEQCIG83Xq1yAAZk5QPBu9TjbGD/zh7T0udkMDL/TuMWeQcxAiAvhdcn+4hu+iX73jopvIRYXvQKjAu4VyU49rdvFaLpbQ=="
-}
