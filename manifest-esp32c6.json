@@ -1,8 +1,8 @@
 {
-  "version": "1.1.1",
-  "url": "https://raw.githubusercontent.com/jmvandamme/remote-phantom-firmware/main/firmware/remote-phantom-1.1.1-esp32c6.bin",
-  "size": 1378976,
-  "sha256": "80aeca1f040949c8d259b99798babdcd6c0990f57e4eca78a884dfa7d6d03f91",
-  "notes": "Version de test de la mise à jour par Internet.",
-  "signature": "MEUCIQCfvYVGVOCG+ZgaJjhqyaNtGfSXKViPT0pYdPBeLPPZ8gIgTMcDz7CbZOjuC2xne8hxtpS6abX5c4Sm4fzXcoKQ2NI="
+  "version": "1.2.0",
+  "url": "https://raw.githubusercontent.com/jmvandamme/remote-phantom-firmware/main/firmware/remote-phantom-1.2.0-esp32c6.bin",
+  "size": 1379152,
+  "sha256": "8970e14efd884b493d7df29db266e74d38f4ec04f142086a0a43cd6ff035c143",
+  "notes": "Voyant d'état sur la LED bleue : éteinte quand tout va bien, clignotante en configuration, en connexion ou pendant une mise à jour.",
+  "signature": "MEQCIFWVyUOMIkNr1e/oCZcRaXtzyX5zEfD3a6hFTKqrI+mHAiBO+VsHY/TSJ2mA5md3FDrnPDo0VVHxhvfWPsy9itsqIw=="
 }
